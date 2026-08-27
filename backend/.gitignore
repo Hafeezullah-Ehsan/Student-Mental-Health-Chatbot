@@ -1,0 +1,6 @@
+rag_env/
+__pycache__/
+.env
+*.zip
+.vscode/
+*.pyc
